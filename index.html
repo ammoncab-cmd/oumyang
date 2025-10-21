@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ศูนย์สุขภาพชุมชนอุ่มยาง | Health Promoting Hospital</title>
+  <meta name="description" content="เว็บไซต์ประชาสัมพันธ์กิจกรรมและบริการสุขภาพชุมชน พร้อมฟอร์มติดต่อและดาวน์โหลดเอกสาร" />
+
+  <!-- ฟอนต์ไทย -->
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Kanit', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+    .glass { backdrop-filter: blur(8px); background: rgba(255,255,255,0.7); }
+    .container { max-width: 1100px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/90 border-b border-slate-200">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-semibold">
+        <span class="inline-block w-9 h-9 rounded-xl bg-emerald-600"></span>
+        <span>รพ.สต.อุ่มยาง</span>
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#home" class="hover:text-emerald-700">หน้าแรก</a>
+        <a href="#services" class="hover:text-emerald-700">บริการ</a>
+        <a href="#news" class="hover:text-emerald-700">ข่าว/กิจกรรม</a>
+        <a href="#bmi" class="hover:text-emerald-700">คำนวณ BMI</a>
+        <a href="#downloads" class="hover:text-emerald-700">ดาวน์โหลด</a>
+        <a href="#contact" class="hover:text-emerald-700">ติดต่อ</a>
+      </nav>
+      <button id="openMenu" class="md:hidden p-2 rounded-lg border">เมนู</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="hidden md:hidden fixed inset-0 bg-black/40">
+    <div class="ml-auto w-72 h-full bg-white p-5 space-y-3">
+      <div class="flex items-center justify-between">
+        <strong>เมนู</strong>
+        <button id="closeMenu" class="p-2 rounded-lg border">ปิด</button>
+      </div>
+      <a href="#home" class="block py-2">หน้าแรก</a>
+      <a href="#services" class="block py-2">บริการ</a>
+      <a href="#news" class="block py-2">ข่าว/กิจกรรม</a>
+      <a href="#bmi" class="block py-2">คำนวณ BMI</a>
+      <a href="#downloads" class="block py-2">ดาวน์โหลด</a>
+      <a href="#contact" class="block py-2">ติดต่อ</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-emerald-100 via-white to-sky-100"></div>
+    <div class="container mx-auto px-4 py-16 md:py-24 relative">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-3xl md:text-5xl font-bold leading-tight">
+            ใกล้ชิด เข้าถึง ดูแลทั่วถึง
+          </h1>
+          <p class="mt-4 text-slate-600 md:text-lg">
+            ช่องทางข้อมูลบริการสุขภาพ ข่าวประชาสัมพันธ์ และกิจกรรมส่งเสริมสุขภาพของชุมชนอุ่มยาง
+          </p>
+          <div class="mt-6 flex gap-3">
+            <a href="#services" class="px-5 py-3 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700">ดูบริการ</a>
+            <a href="#contact" class="px-5 py-3 rounded-xl border border-slate-300 hover:bg-white">ติดต่อเรา</a>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 shadow-xl">
+          <h3 class="font-semibold text-lg">เวลาทำการ</h3>
+          <ul class="mt-2 text-slate-700 text-sm space-y-1">
+            <li>จันทร์–ศุกร์ 08:30–16:30</li>
+            <li>หยุดราชการและนักขัตฤกษ์</li>
+            <li>โทร: 0x-xxx-xxxx (แก้ไขได้)</li>
+          </ul>
+          <div class="mt-4">
+            <iframe class="w-full h-56 rounded-xl" src="https://www.google.com/maps?q=15.244,104.848&hl=th&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="container mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold">บริการของเรา</h2>
+    <div class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="p-5 rounded-2xl bg-white shadow">
+        <h3 class="font-semibold">ตรวจรักษาผู้ป่วยนอก</h3>
+        <p class="text-sm text-slate-600 mt-1">ให้บริการตรวจเบื้องต้น คัดกรอง ส่งต่อ</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow">
+        <h3 class="font-semibold">ฝากครรภ์/เด็กดี (ANC/Well Baby)</h3>
+        <p class="text-sm text-slate-600 mt-1">ติดตามพัฒนาการและวัคซีน</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow">
+        <h3 class="font-semibold">คลินิก NCDs</h3>
+        <p class="text-sm text-slate-600 mt-1">เบาหวาน ความดัน ไขมัน เลิกบุหรี่</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow">
+        <h3 class="font-semibold">รณรงค์ไข้เลือดออก</h3>
+        <p class="text-sm text-slate-600 mt-1">พ่นหมอกควัน เคาะประตูบ้าน</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow">
+        <h3 class="font-semibold">เยี่ยมบ้าน/ผู้สูงอายุ</h3>
+        <p class="text-sm text-slate-600 mt-1">ฟื้นฟู กายภาพ ป้องกันการหกล้ม</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow">
+        <h3 class="font-semibold">ให้คำปรึกษา</h3>
+        <p class="text-sm text-slate-600 mt-1">โภชนาการ สุขภาพจิต สุขภาพช่องปาก</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="bg-white border-y">
+    <div class="container mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-bold">ข่าว/กิจกรรมล่าสุด</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6" id="newsList">
+        <!-- ใส่ข่าวเป็นการ์ด 3 ใบเป็นตัวอย่าง -->
+        <article class="p-5 rounded-2xl border">
+          <div class="text-xs text-slate-500">20 ต.ค. 2568</div>
+          <h3 class="font-semibold mt-2">อบรมอสม. เฝ้าระวังไข้เลือดออก</h3>
+          <p class="text-sm text-slate-600 mt-1">ร่วมมือชุมชนกำจัดแหล่งเพาะพันธุ์ยุงลาย</p>
+        </article>
+        <article class="p-5 rounded-2xl border">
+          <div class="text-xs text-slate-500">05 ต.ค. 2568</div>
+          <h3 class="font-semibold mt-2">คัดกรอง 3อ2ส ที่ศาลากลางบ้าน</h3>
+          <p class="text-sm text-slate-600 mt-1">เช็กพฤติกรรมเสี่ยง โรคเรื้อรัง</p>
+        </article>
+        <article class="p-5 rounded-2xl border">
+          <div class="text-xs text-slate-500">25 ก.ย. 2568</div>
+          <h3 class="font-semibold mt-2">หน่วยตรวจสุขภาพนักเรียน</h3>
+          <p class="text-sm text-slate-600 mt-1">ตรวจฟัน สายตา ชั่งน้ำหนัก วัดส่วนสูง</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BMI Calculator -->
+  <section id="bmi" class="container mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold">คำนวณค่า BMI</h2>
+    <p class="text-slate-600 mt-2">กรอกส่วนสูงและน้ำหนัก ระบบจะคำนวณอัตโนมัติ</p>
+
+    <div class="mt-6 grid md:grid-cols-2 gap-6">
+      <div class="p-6 bg-white rounded-2xl shadow">
+        <label class="block text-sm">ส่วนสูง (ซม.)</label>
+        <input id="height" type="number" class="mt-1 w-full border rounded-xl p-3" placeholder="เช่น 165" />
+        <label class="block text-sm mt-4">น้ำหนัก (กก.)</label>
+        <input id="weight" type="number" class="mt-1 w-full border rounded-xl p-3" placeholder="เช่น 62" />
+        <button id="calc" class="mt-4 w-full px-4 py-3 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700">คำนวณ</button>
+        <div id="result" class="mt-4 text-center text-lg font-semibold"></div>
+        <div id="advice" class="mt-2 text-center text-sm text-slate-600"></div>
+      </div>
+
+      <div class="p-6 bg-white rounded-2xl shadow">
+        <h3 class="font-semibold">เกณฑ์การแปลผล BMI (เอเชีย)</h3>
+        <ul class="mt-2 text-sm space-y-2 text-slate-700">
+          <li><span class="font-medium">น้อยกว่า 18.5</span> = น้ำหนักน้อย</li>
+          <li><span class="font-medium">18.5–22.9</span> = น้ำหนักปกติ</li>
+          <li><span class="font-medium">23.0–24.9</span> = น้ำหนักเกิน</li>
+          <li><span class="font-medium">25.0–29.9</span> = อ้วนระดับ 1</li>
+          <li><span class="font-medium">≥ 30.0</span> = อ้วนระดับ 2</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Downloads -->
+  <section id="downloads" class="bg-white border-y">
+    <div class="container mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-bold">ดาวน์โหลดเอกสาร</h2>
+      <div class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <a href="#" class="block p-5 rounded-2xl border hover:bg-slate-50">
+          <div class="font-semibold">แบบฟอร์มลงทะเบียนตรวจสุขภาพ</div>
+          <div class="text-sm text-slate-500">PDF / 1 หน้า</div>
+        </a>
+        <a href="#" class="block p-5 rounded-2xl border hover:bg-slate-50">
+          <div class="font-semibold">คำกล่าวรายงานโครงการ (DOCX)</div>
+          <div class="text-sm text-slate-500">แก้ไขได้</div>
+        </a>
+        <a href="#" class="block p-5 rounded-2xl border hover:bg-slate-50">
+          <div class="font-semibold">โปสเตอร์รณรงค์ไข้เลือดออก (PNG)</div>
+          <div class="text-sm text-slate-500">ขนาด 1×1 ม.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold">ติดต่อเรา</h2>
+    <p class="text-slate-600 mt-2">กรอกข้อความ ทีมงานจะติดต่อกลับทางอีเมล</p>
+
+    <form id="contactForm" class="mt-6 grid md:grid-cols-2 gap-6">
+      <div class="md:col-span-1">
+        <label class="block text-sm">ชื่อ-สกุล</label>
+        <input name="name" required class="mt-1 w-full border rounded-xl p-3" placeholder="ชื่อผู้ติดต่อ" />
+      </div>
+      <div class="md:col-span-1">
+        <label class="block text-sm">อีเมล</label>
+        <input name="email" type="email" required class="mt-1 w-full border rounded-xl p-3" placeholder="example@mail.com" />
+      </div>
+      <div class="md:col-span-2">
+        <label class="block text-sm">ข้อความ</label>
+        <textarea name="message" required class="mt-1 w-full border rounded-xl p-3 h-32" placeholder="รายละเอียด"></textarea>
+      </div>
+      <div class="md:col-span-2 flex items-center gap-3">
+        <button class="px-5 py-3 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700" type="submit">ส่งข้อความ</button>
+        <span id="formStatus" class="text-sm text-slate-600"></span>
+      </div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-200">
+    <div class="container mx-auto px-4 py-10 grid md:grid-cols-3 gap-6">
+      <div>
+        <div class="font-semibold">รพ.สต.อุ่มยาง</div>
+        <p class="text-sm text-slate-400 mt-2">บริการสุขภาพปฐมภูมิ ใส่ใจชุมชนอุ่มยาง</p>
+      </div>
+      <div>
+        <div class="font-semibold">ลิงก์ด่วน</div>
+        <ul class="mt-2 text-sm">
+          <li><a href="#services" class="hover:underline">บริการ</a></li>
+          <li><a href="#news" class="hover:underline">ข่าว/กิจกรรม</a></li>
+          <li><a href="#downloads" class="hover:underline">ดาวน์โหลด</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold">ติดต่อ</div>
+        <ul class="mt-2 text-sm">
+          <li>ที่อยู่: (แก้ไขได้)</li>
+          <li>โทร: 0x-xxx-xxxx</li>
+          <li>อีเมล: example@hospital.go.th</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 text-center text-xs py-4">© <span id="year"></span> UmYuang HPH. All rights reserved.</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // ปีในฟุตเตอร์
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // เมนูมือถือ
+    const openBtn = document.getElementById('openMenu');
+    const closeBtn = document.getElementById('closeMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    openBtn?.addEventListener('click', () => mobileMenu.classList.remove('hidden'));
+    closeBtn?.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    mobileMenu?.addEventListener('click', (e) => { if (e.target === mobileMenu) mobileMenu.classList.add('hidden'); });
+
+    // BMI
+    const height = document.getElementById('height');
+    const weight = document.getElementById('weight');
+    const result = document.getElementById('result');
+    const advice = document.getElementById('advice');
+    document.getElementById('calc').addEventListener('click', () => {
+      const h = parseFloat(height.value);
+      const w = parseFloat(weight.value);
+      if (!h || !w) { result.textContent = 'กรุณากรอกให้ครบ'; advice.textContent=''; return; }
+      const bmi = w / Math.pow(h/100, 2);
+      result.textContent = `BMI = ${bmi.toFixed(1)}`;
+      let msg = '';
+      if (bmi < 18.5) msg = 'น้ำหนักน้อย: เพิ่มอาหารโปรตีน พลังงาน และออกกำลังกายแบบแรงต้าน';
+      else if (bmi < 23) msg = 'ปกติ: รักษาพฤติกรรม 3อ2ส ดื่มน้ำ พักผ่อนให้พอ';
+      else if (bmi < 25) msg = 'น้ำหนักเกิน: ลดหวาน มัน เค็ม เพิ่มผัก ผลไม้';
+      else if (bmi < 30) msg = 'อ้วนระดับ 1: ควบคุมแคลอรี + เดินเร็ว 150 นาที/สัปดาห์';
+      else msg = 'อ้วนระดับ 2: ปรึกษา จนท. สธ. วางแผนโภชนาการและกิจกรรม';
+      advice.textContent = msg;
+    });
+
+    // ฟอร์มติดต่อ (ตัวอย่างบันทึกลง localStorage แทนแบ็กเอนด์จริง)
+    const form = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      const all = JSON.parse(localStorage.getItem('contact_msgs')||'[]');
+      all.push({ ...data, at: new Date().toISOString() });
+      localStorage.setItem('contact_msgs', JSON.stringify(all));
+      form.reset();
+      formStatus.textContent = 'ส่งสำเร็จ (ตัวอย่าง: เก็บในเครื่องคุณ)';
+      setTimeout(()=> formStatus.textContent = '', 3000);
+    });
+  </script>
+</body>
+</html>
